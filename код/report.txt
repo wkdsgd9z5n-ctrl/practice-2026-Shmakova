@@ -1,0 +1,45 @@
+Размер датасета:
+(2500, 9)
+
+Столбцы:
+Index(['Unnamed: 0', 'Album', 'Artist Name', 'Release Date', 'Genres',
+       'Descriptors', 'Average Rating', 'Number of Ratings',
+       'Number of Reviews'],
+      dtype='str')
+
+Типы данных:
+Unnamed: 0             int64
+Album                    str
+Artist Name              str
+Release Date             str
+Genres                   str
+Descriptors              str
+Average Rating       float64
+Number of Ratings        str
+Number of Reviews      int64
+dtype: object
+
+Пропущенные значения:
+Unnamed: 0            0
+Album                 0
+Artist Name           0
+Release Date          0
+Genres                0
+Descriptors          50
+Average Rating        0
+Number of Ratings     0
+Number of Reviews     0
+dtype: int64
+
+Статистика:
+        Unnamed: 0  ...  Number of Reviews
+count  2500.000000  ...        2500.000000
+mean   2475.144000  ...          73.234000
+std    1449.757806  ...         115.413116
+min       0.000000  ...           0.000000
+25%    1200.750000  ...          14.000000
+50%    2442.500000  ...          36.000000
+75%    3729.000000  ...          83.250000
+max    4998.000000  ...        1549.000000
+
+[8 rows x 3 columns]
